@@ -1,0 +1,8 @@
+ORIGINAL BLOCKCHAIN
+5 blocks created successfully.
+
+CHAIN VERIFICATION
+Blockchain is VALID
+
+TAMPER TEST
+Block 3: INVALID - Data changed
