@@ -1,47 +1,53 @@
-Python Hash Chain | Blockchain Internship
+🔗 Python Hash Chain
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python"/>
-  <img src="https://img.shields.io/badge/Blockchain-SHA--256-purple"/>
-  <img src="https://img.shields.io/badge/EdBytes-Task%2002-orange"/>
-</p>📌 Project Overview
+Tamper-Evident Data Verification Using SHA-256
 
-This project implements a Tamper-Evident Hash Chain using Python as part of the EdBytes Blockchain Virtual Internship.
+📌 Project Overview
 
-It demonstrates how SHA-256 cryptographic hashing connects multiple fictional parcel custody records and helps identify unauthorized data modifications.
+This project demonstrates a simple tamper-evident hash chain using Python and SHA-256 cryptographic hashing.
 
-🎯 Key Objectives
+It links fictional parcel custody records and verifies data integrity by detecting unauthorized modifications.
 
-- Implement SHA-256 hashing.
-- Create and link five blocks.
-- Maintain previous hash references.
-- Verify blockchain integrity.
-- Detect record modifications through tamper testing.
+✨ Key Features
 
-⚙️ Technologies Used
+- SHA-256 hash generation
+- Five-block hash chain creation
+- Previous hash linking
+- Chain integrity verification
+- Tamper detection
+
+🛠️ Technologies Used
 
 - Python 3
 - hashlib
-- JSON
-- GitHub
+- CSV
 
-🔄 Implementation
+⚙️ Implementation
 
-1. Generate SHA-256 hashes for parcel records.
-2. Create five blocks containing fictional parcel information.
-3. Link each block using the previous block's hash.
-4. Verify the original chain.
-5. Modify one record and perform tamper detection.
+1. Store fictional parcel custody records.
+2. Generate SHA-256 hashes.
+3. Link blocks using previous hash values.
+4. Verify the complete hash chain.
+5. Modify a record and test tamper detection.
 
-🧪 Testing Results
+📂 Project Structure
 
-Test| Result
-SHA-256 generation| Passed
-Five-block creation| Passed
-Original chain verification| Valid
-Modified record detection| Invalid
+- "hash_chain.py" – Main Python implementation
+- "custody-log.csv" – Sample parcel custody records
+- "output.txt" – Program execution output
 
-📂 Project Files
+🎯 Learning Outcomes
 
-- "Hash_chain.py" – Main Python implementation
-- "custody-log.csv" – Fictional parcel records
+- Blockchain fundamentals
+- Cryptographic hashing
+- Block linking mechanism
+- Data integrity verification
+- Tamper detection
+
+🏁 Conclusion
+
+This project provides a practical demonstration of how cryptographic hashing and linked blocks help maintain data integrity and identify unauthorized changes.
+
+---
+
+Built with Python | SHA-256 | Blockchain Fundamentals 
