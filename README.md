@@ -1,4 +1,4 @@
-🔗 Python Hash Chain | Blockchain Internship
+Python Hash Chain | Blockchain Internship
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python"/>
@@ -45,33 +45,3 @@ Modified record detection| Invalid
 
 - "Hash_chain.py" – Main Python implementation
 - "custody-log.csv" – Fictional parcel records
-- "output.txt" – Program execution output
-- "README.md" – Project documentation
-
-📚 Key Learnings
-
-- Blockchain fundamentals
-- Cryptographic hashing
-- Block linking mechanism
-- Data integrity verification
-- Tamper detection
-
-👩‍💻 Internship Details
-
-Organization: EdBytes
-
-Program: Blockchain Virtual Internship
-
-Task: 02 – A Tamper-Evident Hash Chain
-
-Domain: Blockchain Technology
-
-✨ Conclusion
-
-Successfully implemented a Python-based hash chain to understand how cryptographic hashing and block linking help maintain data integrity and detect unauthorized modifications.
-
----
-
-<p align="center">
-  <b>Learning • Implementing • Innovating</b>
-</p>
