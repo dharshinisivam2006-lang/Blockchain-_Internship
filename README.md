@@ -1,32 +1,77 @@
+🔗 Python Hash Chain | Blockchain Internship
 
-# Python Hash Chain
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python"/>
+  <img src="https://img.shields.io/badge/Blockchain-SHA--256-purple"/>
+  <img src="https://img.shields.io/badge/EdBytes-Task%2002-orange"/>
+</p>📌 Project Overview
 
-## Internship
-EdBytes - Blockchain Virtual Internship
+This project implements a Tamper-Evident Hash Chain using Python as part of the EdBytes Blockchain Virtual Internship.
 
-## Task 2: Python Hash Chain
+It demonstrates how SHA-256 cryptographic hashing connects multiple fictional parcel custody records and helps identify unauthorized data modifications.
 
-### Objective
-To understand how blocks are connected using
-cryptographic hashing.
+🎯 Key Objectives
 
-### Technologies Used
-- Python
-- SHA-256
+- Implement SHA-256 hashing.
+- Create and link five blocks.
+- Maintain previous hash references.
+- Verify blockchain integrity.
+- Detect record modifications through tamper testing.
+
+⚙️ Technologies Used
+
+- Python 3
 - hashlib
+- JSON
+- GitHub
 
-### Concepts Learned
-- Blockchain
-- Cryptographic Hashing
-- Previous Hash
-- Block Linking
+🔄 Implementation
 
-### How to Run
-python Hash_chain.py
+1. Generate SHA-256 hashes for parcel records.
+2. Create five blocks containing fictional parcel information.
+3. Link each block using the previous block's hash.
+4. Verify the original chain.
+5. Modify one record and perform tamper detection.
 
-### Output
-The program generates unique SHA-256
-hash values for three connected blocks.
+🧪 Testing Results
 
-### Author
-Dharshini P.
+Test| Result
+SHA-256 generation| Passed
+Five-block creation| Passed
+Original chain verification| Valid
+Modified record detection| Invalid
+
+📂 Project Files
+
+- "Hash_chain.py" – Main Python implementation
+- "custody-log.csv" – Fictional parcel records
+- "output.txt" – Program execution output
+- "README.md" – Project documentation
+
+📚 Key Learnings
+
+- Blockchain fundamentals
+- Cryptographic hashing
+- Block linking mechanism
+- Data integrity verification
+- Tamper detection
+
+👩‍💻 Internship Details
+
+Organization: EdBytes
+
+Program: Blockchain Virtual Internship
+
+Task: 02 – A Tamper-Evident Hash Chain
+
+Domain: Blockchain Technology
+
+✨ Conclusion
+
+Successfully implemented a Python-based hash chain to understand how cryptographic hashing and block linking help maintain data integrity and detect unauthorized modifications.
+
+---
+
+<p align="center">
+  <b>Learning • Implementing • Innovating</b>
+</p>
